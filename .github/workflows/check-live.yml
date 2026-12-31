@@ -1,0 +1,21 @@
+name: check-live
+on:
+  push:
+    branches: [check-live]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for u in https://archilable.com/ https://archilable.com/en/ https://archilable.pages.dev/; do
+            echo "== $u"; curl -sSI "$u" | grep -iE '^(HTTP|x-robots|server|location)' || true; done
+          for p in main BOARD PROJECTS ABOUTUS 18 19 20 21 22 23 24 25 26 27 shop_view/1 shop_view/14 nope-xyz sitemap.xml; do
+            curl -sS -o /dev/null -w "/$p %{http_code} %{redirect_url}\n" "https://archilable.com/$p"; done
+          for u in http://archilable.com/ http://www.archilable.com/en/ https://www.archilable.com/23; do
+            curl -sS -o /dev/null -w "$u %{http_code} %{redirect_url}\n" "$u"; done
+          bad=0; n=0; for f in $(cd dist && find images assets -type f); do n=$((n+1)); c=$(curl -sS -o /dev/null -w '%{http_code}' "https://archilable.com/$f"); [ "$c" = 200 ] || { bad=$((bad+1)); echo "BAD $c $f"; }; done; echo "files $n bad $bad"
+          echo Q | openssl s_client -connect archilable.com:443 -servername archilable.com 2>/dev/null | openssl x509 -noout -subject -issuer -dates
+          curl -sS https://archilable.com/ | sha256sum; sha256sum dist/index.html
