@@ -2,7 +2,7 @@
 """아키레이블 사이트 빌더. 추가 설치 없이 python3 build.py 한 번이면 dist/ 에 국문·영문이 함께 나온다.
    글은 모두 data/site.json 에 있고, 한 문장마다 {"ko": …, "en": …} 가 나란히 있다.
    python3 build.py --preview 는 두 언어를 한 장에 담은 미리보기를 preview/ 에 만든다."""
-import json, re, shutil, sys
+import hashlib, json, re, shutil, sys
 from html import escape
 from pathlib import Path
 
@@ -15,6 +15,8 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="
          '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">'
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@300;400;500&display=swap">')
 MARK = '<svg viewBox="0 0 3 4" aria-hidden="true"><path fill-rule="evenodd" d="M1 0h1l1 1v3H2V3H1v1H0V2l1-1zM1 1v1h1V1z"/></svg>'
+# 내용이 바뀌면 주소도 바뀌어, 저장된 옛 디자인이 새 글과 섞여 보이지 않는다
+VER = {f: hashlib.md5((ROOT / 'src' / f).read_bytes()).hexdigest()[:8] for f in ('styles.css', 'app.js')}
 NEW = 'target="_blank" rel="noopener"'
 
 
@@ -165,7 +167,7 @@ def head(lang):
         u, escape(t(S['title']), True), escape(t(S['description']), True), S['domain'], {'ko': 'ko_KR', 'en': 'en_US'}[lang]))
     o += ['<meta name="naver-site-verification" content="%s">' % v for v in S['naverVerification']]
     o.append('<meta name="theme-color" content="#0a0a0a"><link rel="icon" href="/favicon.svg" type="image/svg+xml">' + FONTS)
-    o.append('<link rel="stylesheet" href="/assets/styles.css"><script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c'))
+    o.append('<link rel="stylesheet" href="/assets/styles.css?v=%s"><script type="application/ld+json">%s</script>' % (VER['styles.css'], json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c')))
     return '\n'.join(o)
 
 
@@ -192,7 +194,7 @@ def build():
     out, used = fresh('dist'), []
     for l in LANGS:
         p = Page(l, '/images/')
-        html = '<!DOCTYPE html>\n<html lang="%s">\n<head>\n%s\n</head>\n<body>\n%s\n<script src="/assets/app.js" defer></script>\n</body>\n</html>\n' % (l, head(l), p.body())
+        html = '<!DOCTYPE html>\n<html lang="%s">\n<head>\n%s\n</head>\n<body>\n%s\n<script src="/assets/app.js?v=%s" defer></script>\n</body>\n</html>\n' % (l, head(l), p.body(), VER['app.js'])
         write(out / PATHS[l].strip('/') / 'index.html', html)
         used += p.used
     copy_images(out, used)
@@ -207,7 +209,7 @@ def build():
     write(out / 'llms.txt', '# ARCHILABLE (아키레이블)\n\n> %s\n> %s\n\n- 국문: %s/\n- English: %s/en/\n\n## Stays\n%s' % (S['description']['ko'], S['description']['en'], S['domain'], S['domain'], ''.join('- [%s](%s): %s. %s\n' % (s['name'], s['buttons'][0]['href']['en'], s['meta']['en'], s['sections'][0]['lead']['en']) for s in D['stays'])))
     write(out / '_headers', '/*\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: SAMEORIGIN\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()\n\n/images/*\n  Cache-Control: public, max-age=604800\n\n/assets/*\n  Cache-Control: public, max-age=0, must-revalidate\n\nhttps://:project.pages.dev/*\n  X-Robots-Tag: noindex\n\nhttps://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex\n')
     write(out / '_redirects', (ROOT / 'src/redirects.txt').read_text('utf8'))
-    write(out / '404.html', '<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>ARCHILABLE</title><link rel="stylesheet" href="/assets/styles.css"></head><body><div class="alh-in" style="padding-top:160px"><div class="alh-label">404</div><p>찾으시는 페이지가 없습니다.<br>This page could not be found.</p><p><a class="alh-more" href="/">ARCHILABLE</a></p></div></body></html>\n')
+    write(out / '404.html', '<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>ARCHILABLE</title><link rel="stylesheet" href="/assets/styles.css?v=' + VER['styles.css'] + '"></head><body><div class="alh-in" style="padding-top:160px"><div class="alh-label">404</div><p>찾으시는 페이지가 없습니다.<br>This page could not be found.</p><p><a class="alh-more" href="/">ARCHILABLE</a></p></div></body></html>\n')
     return out, used
 
 
