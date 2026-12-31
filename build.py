@@ -64,7 +64,7 @@ class Page:
         h, t = D['home'], self.t
         cards = ''.join('<a class="alh-card%s" href="#stay-%s" data-open="alh-st-%s"><div class="ph">%s</div><h3>%s</h3><span>%s</span></a>' % (
             ' wide' if i == len(D['stays']) - 1 else '', s['id'], s['id'], self.pic(s['card'], s['name']), s['name'], s['region']) for i, s in enumerate(D['stays']))
-        proj = ''.join('<a href="%s" %s><div><h3>%s</h3><p>%s</p></div><i aria-hidden="true">↗</i></a>' % (p['href'], NEW, t(p['name']), t(p['text'])) for p in h['projects']['items'])
+        proj = ''.join('<a href="%s" %s><div><h3>%s</h3><p>%s</p></div><i aria-hidden="true">↗</i>%s</a>' % (p['href'], NEW, t(p['name']), t(p['text']), '<div class="ph">%s</div>' % self.pic(p['photo'], t(p['alt'])) if p.get('photo') else '') for p in h['projects']['items'])
         tel = S['phone']['en'].replace(' ', '').replace('-', '')
         a, f, c = h['about'], h['founder'], h['contact']
         return ('<div id="top" class="alh-hero"><h1>%s<span class="vh">ARCHILABLE</span></h1><p>%s</p></div><div class="alh">'
