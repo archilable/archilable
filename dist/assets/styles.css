@@ -36,7 +36,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:1px solid #9a
 .alh-menu a{font-size:20px;font-weight:400;letter-spacing:.2em}
 
 /* 첫 화면 */
-.alh-hero{background:#000;padding:calc(124px + env(safe-area-inset-top)) 24px 32px;text-align:center}
+.alh-hero{background:#000;padding:calc(188px + env(safe-area-inset-top)) 24px 29px;text-align:center}
 .alh-hero h1{font-size:0;line-height:0}
 .alh-hero img{width:min(539px,86vw);height:auto;display:block;margin:0 auto}
 .alh-hero p{text-wrap:balance;font-size:22px;font-weight:700;line-height:1.3;letter-spacing:1px;color:#e9e9e9}
