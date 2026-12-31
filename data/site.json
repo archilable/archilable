@@ -1,0 +1,1656 @@
+{
+ "site": {
+  "domain": "https://archilable.com",
+  "email": "archiry@archilable.com",
+  "phone": {
+   "ko": "010-7136-5550",
+   "en": "+82 10-7136-5550"
+  },
+  "title": {
+   "ko": "아키레이블 ARCHILABLE | 공간·브랜드·콘텐츠",
+   "en": "ARCHILABLE | Space, Brand, Content"
+  },
+  "description": {
+   "ko": "아키레이블(ARCHILABLE)은 공간과 브랜드를 기획하고 운영하며, 공간에서 발견한 이야기를 콘텐츠로 나누는 레이블입니다.",
+   "en": "ARCHILABLE is a label that plans and runs spaces and brands, and shares the stories found in those spaces as content."
+  },
+  "naverVerification": [
+   "3fdc6b39552dbfeba23aaf5686eaeb22ef965cc4",
+   "22482e0c8e492bea0d7ee23153200bfb8be47d49"
+  ],
+  "address": {
+   "ko": "서울특별시 서대문구 연희동 727 202호",
+   "en": "Unit 202, 727 Yeonhui-dong, Seodaemun-gu, Seoul, Korea"
+  }
+ },
+ "ui": {
+  "menu": {
+   "ko": "메뉴",
+   "en": "Menu"
+  },
+  "close": {
+   "ko": "닫기",
+   "en": "Close"
+  },
+  "lang": {
+   "ko": "언어",
+   "en": "Language"
+  },
+  "photo": {
+   "ko": "사진",
+   "en": "photo"
+  },
+  "stays": {
+   "ko": "← Explore All Stays",
+   "en": "← Explore All Stays"
+  },
+  "next": {
+   "ko": "Next:",
+   "en": "Next:"
+  }
+ },
+ "home": {
+  "slogan": "WE BUILD TOGETHER, AND CREATE BEYOND",
+  "about": {
+   "label": "ABOUT US",
+   "title": {
+    "ko": "공간의 가능성을 발견하고,<br>새로운 가치를 만들어 갑니다.",
+    "en": "We find what a space can be,<br>and make something new of it."
+   },
+   "text": "Architecture · Hospitality · Contents · Technology",
+   "more": "Discover Our Philosophy"
+  },
+  "staysLabel": "OUR STAYS",
+  "projects": {
+   "label": "OUR PROJECTS",
+   "items": [
+    {
+     "name": {
+      "ko": "DESIGN TRIP",
+      "en": "DESIGN TRIP"
+     },
+     "text": {
+      "ko": "감도와 감각을 경험하는 여정",
+      "en": "Journeys for the eye and the senses"
+     },
+     "href": "https://www.designtrip.kr"
+    },
+    {
+     "name": {
+      "ko": "취향거처",
+      "en": "CHWIHYANG GEOCHEO"
+     },
+     "text": {
+      "ko": "공간을 만드는 사람들의 이야기",
+      "en": "Stories of the people who make spaces"
+     },
+     "href": "https://www.youtube.com/@archilable"
+    }
+   ]
+  },
+  "founder": {
+   "label": "FOUNDER",
+   "title": {
+    "ko": "Benny Lee 이상묵",
+    "en": "Benny Lee"
+   },
+   "text": "Founder of ARCHILABLE &amp; STAYFOLIO",
+   "more": "VIEW PROFILE"
+  },
+  "contact": {
+   "label": "CONTACT",
+   "text": "Let's build something meaningful together."
+  },
+  "copyright": "© ARCHILABLE. All rights reserved."
+ },
+ "philosophy": {
+  "k1": "01 — OUR PHILOSOPHY",
+  "title": "Small in Scale.<br>Deep in Meaning.<br>Free in Spirit.",
+  "sub": {
+   "ko": "규모는 작게.<br>의미는 깊게.<br>생각은 자유롭게.",
+   "en": ""
+  },
+  "k2": "02 — OUR STORY",
+  "storyLead": {
+   "ko": "공간을 통해<br>삶의 가능성을 탐구합니다.",
+   "en": "Exploring what life can be,<br>through space."
+  },
+  "storyText": [
+   {
+    "ko": "아키레이블(ARCHILABLE)은 공간의 본질적 가치와 가능성을 탐구하는 크리에이티브 레이블입니다.",
+    "en": "ARCHILABLE is a creative label that explores the essential value of space and what it makes possible."
+   },
+   {
+    "ko": "우리는 단순한 물리적 공간을 넘어, 그 안에서 일어나는 경험과 이야기, 그리고 일상의 변화를 바라봅니다.",
+    "en": "We look beyond the physical space to the experiences, the stories and the changes in everyday life that happen inside it."
+   },
+   {
+    "ko": "공간, 콘텐츠, 그리고 기술의 결합을 통해 머무름의 경험을 확장하고 새로운 삶의 방식을 제안합니다.",
+    "en": "By bringing together space, content and technology, we widen the experience of staying and propose new ways of living."
+   }
+  ],
+  "k3": "03 — WHAT WE DO",
+  "what": [
+   {
+    "name": "ARCHITECTURE · HOSPITALITY",
+    "text": {
+     "ko": "공간의 구조와 맥락을 이해하고, 머무는 경험의 밀도를 설계합니다.",
+     "en": "We read the structure and context of a space, and design the depth of the time spent there."
+    }
+   },
+   {
+    "name": "CONTENTS · STORYTELLING",
+    "text": {
+     "ko": "브랜드의 철학과 이야기가 자연스럽게 전달되는 콘텐츠를 만듭니다.",
+     "en": "We make content that lets a brand’s philosophy and story come across naturally."
+    }
+   },
+   {
+    "name": "TECHNOLOGY · OPERATION",
+    "text": {
+     "ko": "시스템과 기술의 연결을 통해 지속 가능한 공간의 운영을 구현합니다.",
+     "en": "We connect systems and technology so that a space can be run well for the long term."
+    }
+   }
+  ],
+  "k4": "04 — ARCHIVE &amp; STAYS",
+  "staysLead": {
+   "ko": "ARCHILABLE의 시선은<br>다양한 공간으로 이어집니다.",
+   "en": "The way ARCHILABLE sees<br>carries on into many spaces."
+  },
+  "staysText": {
+   "ko": "우리가 만들고 연결하는 스테이는<br>각각의 고유한 맥락과 이야기를 품고 있습니다.",
+   "en": "Each stay we make and connect<br>holds a context and a story of its own."
+  },
+  "k5": "05 — VISION",
+  "visionTitle": "HUMAN CREATIVITY,<br>NEW POSSIBILITIES.",
+  "vision": [
+   {
+    "ko": "기술이 발전할수록 중요한 것은<br>결국 사람의 시선과 감각입니다.",
+    "en": "The further technology goes, the more it comes down to<br>how people see and feel."
+   },
+   {
+    "ko": "아키레이블은 사람과 공간, 그리고 기술의 균형 속에서<br>더 나은 경험과 새로운 가능성을 만들어 갑니다.",
+    "en": "In the balance of people, space and technology,<br>ARCHILABLE makes better experiences and new possibilities."
+   }
+  ],
+  "k6": "06 — OUR MANIFESTO",
+  "manifestoTitle": "WE BUILD TOGETHER,<br>AND CREATE BEYOND.",
+  "manifesto": [
+   {
+    "ko": "우리는 생각의 결이 맞는 사람들과 함께<br>더 좋은 공간과 더 나은 경험을 만들어갑니다.",
+    "en": "With people whose thinking runs along the same grain,<br>we make better spaces and better experiences."
+   },
+   {
+    "ko": "작은 디테일에서 시작된 변화가<br>오래 기억되는 가치로 남기를 바랍니다.",
+    "en": "We hope that change begun in small details<br>stays on as something long remembered."
+   }
+  ],
+  "brandLabel": "BRAND MANIFESTO",
+  "brand": {
+   "ko": "좋은 공간은 사람을 머물게 하고,<br>좋은 경험은 삶을 바꿉니다.",
+   "en": "A good space makes people stay.<br>A good experience changes a life."
+  }
+ },
+ "story": {
+  "title": {
+   "ko": "우리의 이야기",
+   "en": "Our story"
+  },
+  "blocks": [
+   {
+    "type": "h",
+    "text": {
+     "ko": "도면 한 장",
+     "en": "A single drawing"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "열한 살 때, 아버지가 직접 그린 도면이 건물이 되는 과정을 지켜봤습니다. 충남 서산 해미에 있던 부모님의 식당, 영가든입니다.",
+     "en": "When I was eleven, I watched a drawing my father had made by hand become a building. It was my parents’ restaurant in Haemi, Seosan, on Korea’s west coast, the building that would later become ZEROPLACE."
+    }
+   },
+   {
+    "type": "fig",
+    "img": "story-drawing.jpg",
+    "w": 519,
+    "h": 341,
+    "alt": {
+     "ko": "아버지가 그린 영가든의 입면 도면. 접힌 자국이 노랗게 남아 있다",
+     "en": "My father’s elevation drawing of the restaurant, with yellowed fold lines"
+    },
+    "text": {
+     "ko": "아버지가 그린 영가든 도면",
+     "en": "My father’s drawing of the building that became ZEROPLACE"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "저는 건축을 공부했고, 도시설계 회사에서 5년 8개월을 일했습니다. 그동안 머릿속에 남아 있던 질문이 하나 있습니다. 한 번 지으면 끝나는 건축을, 여러 사람이 거듭 경험하는 것으로 만들 수는 없을까.",
+     "en": "I studied architecture, then worked at an urban design firm for five years and eight months. One question stayed with me all that time. Architecture is finished once it is built. Could I make it something many people experience, again and again?"
+    }
+   },
+   {
+    "type": "more",
+    "text": {
+     "ko": "이야기 이어 읽기",
+     "en": "Keep reading"
+    }
+   },
+   {
+    "type": "h",
+    "text": {
+     "ko": "부모님의 집에서 시작한 일",
+     "en": "It began at my parents’ house"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "답은 멀리 있지 않았습니다. 2008년 부모님의 첫 스테이 수화림이 문을 열었고, 2011년에는 영가든을 고쳐 제로플레이스를 열었습니다. 그 일을 함께한 이상묵, 노경록, 박중현 세 사람이 2014년에 지랩(Z_Lab)을 창업했습니다.",
+     "en": "The answer was not far away. In 2008 my parents’ first stay, SOOHWARIM, opened its doors. In 2011 we renovated the restaurant and opened it as ZEROPLACE. The three of us who did that work together, Lee Sang Muk, Noh Kyung Rok and Park Jung Hyun, founded Z_Lab in 2014."
+    }
+   },
+   {
+    "type": "q",
+    "text": {
+     "ko": "“우리의 시작엔 제로플레이스가 있었다.”",
+     "en": "“At our beginning, there was ZEROPLACE.”"
+    },
+    "cite": {
+     "ko": "2013년 10월, 지랩을 처음 알리며",
+     "en": "October 2013, introducing Z_Lab for the first time"
+    }
+   },
+   {
+    "type": "fig",
+    "img": "story-sketch.jpg",
+    "w": 740,
+    "h": 283,
+    "alt": {
+     "ko": "가구와 구조를 그린 작은 스케치 여러 장을 나란히 모은 그림",
+     "en": "A row of small sketches of furniture and structures"
+    },
+    "text": {
+     "ko": "지랩을 알리는 글에 실었던 스케치",
+     "en": "Sketches from the post that introduced Z_Lab"
+    }
+   },
+   {
+    "type": "h",
+    "year": {
+     "ko": "2012",
+     "en": "2012"
+    },
+    "text": {
+     "ko": "알릴 곳이 없었다",
+     "en": "Nowhere to tell people"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "제로플레이스를 열고 나니 알릴 곳이 마땅치 않았습니다. 숙소를 모아둔 사이트는 많았지만, 어떤 마음으로 이 집을 고쳤는지 적을 자리는 없었습니다. 그래서 제 블로그에 썼습니다. 공사 과정과 호수 풍경, 우리 가족의 이야기를 읽고 사람들이 찾아왔습니다.",
+     "en": "Once ZEROPLACE was open, there was no good place to tell people about it. Plenty of sites listed places to stay, but none had room for why we had restored this house. So I wrote about it on my blog. People read about the construction, the lake and our family, and they came."
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "2012년 12월 19일은 제로플레이스가 첫돌을 맞은 날이자 제 생일이었습니다. 그날 화면 크기에 맞춰 스스로 모양을 바꾸는 웹페이지를 처음 보고, 이런 생각이 떠올랐습니다.",
+     "en": "December 19, 2012 was ZEROPLACE’s first anniversary, and my birthday. That day I saw, for the first time, a web page that changed its own shape to fit the screen, and a thought came to me."
+    }
+   },
+   {
+    "type": "q",
+    "text": {
+     "ko": "“쿨한 오프라인의 집(스테이)을 온라인에도 짓고 싶다.”",
+     "en": "“I want to build cool offline houses (stays) online, too.”"
+    },
+    "cite": {
+     "ko": "그날의 생각을 2020년에 다시 적은 글에서",
+     "en": "That day’s thought, written down again in 2020"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "혼자서는 만들 수 없었습니다. 한 달 뒤 고등학교 동창 모임에서, 학창 시절 컴퓨터에 빠져 있던 두 친구를 다시 만났습니다. 둘은 IT 회사의 대표가 되어 있었습니다. 될 것 같지 않던 이야기를 늘어놓자 친구가 말했습니다.",
+     "en": "I could not build it alone. A month later, at a high school reunion, I met two friends who had been absorbed in computers back in our school days. Both were now running IT companies. I laid out an idea that hardly seemed possible, and one of them said:"
+    }
+   },
+   {
+    "type": "q",
+    "text": {
+     "ko": "“그거 어려운거 아냐. 너 건축가잖아. 우리도 같애. 모든 건 만들고 구축할 수 있어.”",
+     "en": "“That’s not hard. You’re an architect. It’s the same for us. Anything can be made, anything can be built.”"
+    },
+    "cite": {
+     "ko": "같은 글에서",
+     "en": "From the same post"
+    }
+   },
+   {
+    "type": "h",
+    "year": {
+     "ko": "2013",
+     "en": "2013"
+    },
+    "text": {
+     "ko": "블로그의 한 코너",
+     "en": "A corner of my blog"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "웹사이트보다 글이 먼저였습니다. 2013년 6월, 블로그에 새 코너를 열고 스테이폴리오라는 이름을 붙였습니다. 건축학도가 아끼는 작업만 골라 묶는 책, 포트폴리오에서 가져온 이름입니다. 10년 동안 지켜본 장소 가운데 100곳을 추렸고, 첫 이야기로 강원도 삼척의 곰스크를 골랐습니다. 5년을 벼르다 그해 봄에야 다녀온 곳이었습니다.",
+     "en": "The writing came before the website. In June 2013 I opened a new corner on my blog and called it STAYFOLIO. The name comes from portfolio, the book in which an architecture student binds only the work they care about most. From the places I had been watching for ten years I chose a hundred, and for the first story I picked Gomsk, in Samcheok, Gangwon Province. I had meant to go for five years and had finally been there that spring."
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "코너를 열며 몇 가지를 약속했습니다. 친분이나 지원을 받고 쓰지 않을 것. 되도록 직접 하룻밤을 묵어볼 것. 만든 사람을 만나 이야기를 들을 것. 고르는 기준도 네 가지로 정했습니다. 세상에 하나뿐인 이야기가 있는가, 디자인이 끝까지 정교한가, 주인의 마음씀씀이가 느껴지는가, 묵고 나서 치른 값이 아깝지 않은가. 이 네 가지는 회사가 된 뒤에도 그대로였습니다.",
+     "en": "I made a few promises when I opened it. Not to write in return for friendship or favours. To spend a night there myself whenever I could. To meet the people who made the place and hear their story. I also set four standards for choosing. Does it have a story found nowhere else? Is the design careful to the very end? Can you feel the owner’s care? After the stay, does it feel worth what you paid? Those four stayed the same after we became a company."
+    }
+   },
+   {
+    "type": "q",
+    "text": {
+     "ko": "“좋은 장소를 만든 사람들, 그리고 그 장소를 가꾸어나가는 사람들의 이야기를 세상 사람들에게 알리는 창이 되었음 한다.”",
+     "en": "“I hope this becomes a window that shows the world the stories of the people who made good places, and of the people who tend them.”"
+    },
+    "cite": {
+     "ko": "2013년 6월, 스테이폴리오를 시작하며",
+     "en": "June 2013, starting STAYFOLIO"
+    }
+   },
+   {
+    "type": "h",
+    "year": {
+     "ko": "2014",
+     "en": "2014"
+    },
+    "text": {
+     "ko": "여섯 평 차고",
+     "en": "A garage of twenty square metres"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "2013년 가을, 우리 셋은 차례로 회사를 나왔습니다. 처음에는 아는 가구 디자이너들의 작업실에서 책상 한켠을 빌려 썼습니다. 이듬해 초여름, 동네 행사를 보러 간 서촌에서 빈 차고를 만났습니다. 부동산에 나온 지 30분 만에 계약했습니다. 여섯 평이었습니다. 차고였다는 것을 남기고 싶어 이름도 서촌차고라고 지었습니다.",
+     "en": "In the autumn of 2013, the three of us left our jobs one after another. At first we borrowed a corner of a desk in a studio of furniture designers we knew. Early the next summer, we went to see a neighbourhood event in Seochon and came across an empty garage. We signed the lease thirty minutes after it was listed. It was about twenty square metres. We wanted to keep the fact that it had been a garage, so we named it Seochon Chago, the Seochon Garage."
+    }
+   },
+   {
+    "type": "fig",
+    "img": "story-garage.jpg",
+    "w": 640,
+    "h": 640,
+    "alt": {
+     "ko": "파란 하늘 아래 흰 이층 건물. 왼쪽 아래 유리문에 서촌차고 로고가 보인다",
+     "en": "A white two-storey building under a blue sky, with the Seochon Chago logo on the glass door at lower left"
+    },
+    "text": {
+     "ko": "2014년의 서촌차고. 왼쪽 아래 유리문 안이 우리의 작업실이었습니다.",
+     "en": "Seochon Chago in 2014. Our studio was behind the glass door at lower left."
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "스테이를 설계하면서 틈틈이 스테이폴리오를 준비했습니다. 그해 가을 전시에 나오지 않겠느냐는 제안이 왔습니다. 남은 시간은 2주, 일할 사람은 셋. 서로 눈치를 보다가 “콜”을 외쳤습니다. 10월, 집 모양으로 만든 한 평짜리 부스에서 스테이폴리오를 처음 세상에 보여드렸습니다.",
+     "en": "Between designing stays, we worked on STAYFOLIO. That autumn we were asked to join an exhibition. There were two weeks left, and three of us to do the work. We looked at one another for a moment and shouted, “Let’s do it!” In October, from a house-shaped booth of barely three square metres, we showed STAYFOLIO to the world for the first time."
+    }
+   },
+   {
+    "type": "h",
+    "year": {
+     "ko": "2015",
+     "en": "2015"
+    },
+    "text": {
+     "ko": "전화를 받지 않던 사람들",
+     "en": "People who would not pick up the phone"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "좋은 곳을 찾아도 소개하는 일은 쉽지 않았습니다. 광고 회사인 줄 알고 전화조차 받지 않는 분들이 있었습니다. 그래도 찾아다녔습니다. 서른 곳쯤은 제가 직접 가서 묵고, 이야기를 듣고, 사진을 찍었습니다.",
+     "en": "Even when we found a good place, introducing it was not easy. Some owners took us for an ad agency and would not even answer the phone. We went to see them anyway. At about thirty of them, I stayed the night myself, listened to the story and took the photographs."
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "제주 평대리의 벵디1967도 그중 하나입니다. 건축과 아무 인연이 없던 젊은 부부가 땅을 사는 일부터 설계와 공사까지 꼬박 1년을 들여 지은 집이었습니다. 그 과정을 듣다가 눈물이 났습니다. 아마 제로플레이스를 만들던 때가 생각나서였을 겁니다.",
+     "en": "One of them was Bengdi 1967, in Pyeongdae-ri, Jeju. A young couple with no ties to architecture had given it a full year, from buying the land to designing and building the house. As I listened, I found myself in tears. I was probably thinking of the days when we were making ZEROPLACE."
+    }
+   },
+   {
+    "type": "q",
+    "text": {
+     "ko": "“때로는 학교, 회사보다도 좋은 공간을 운영하시는 분들의 이야기가 더 마음 깊이 와닿을 때가 많은 것 같습니다.”",
+     "en": "“There are many times when the stories of people who run good places reach me more deeply than school or work ever did.”"
+    },
+    "cite": {
+     "ko": "2015년 7월, 한 인터뷰에서",
+     "en": "July 2015, from an interview"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "이틀에 한 곳씩, 1년 4개월 만에 200곳을 소개했습니다. 남보다 나은 숙소보다 남과 다른 숙소를 찾았습니다. 그리고 그런 곳을 파인 스테이라고 불렀습니다.",
+     "en": "At one place every two days, we introduced two hundred in a year and four months. We looked for places that were different from the rest rather than better than the rest. We called them fine stays."
+    }
+   },
+   {
+    "type": "h",
+    "year": {
+     "ko": "2016",
+     "en": "2016"
+    },
+    "text": {
+     "ko": "열두 곳으로 연 예약",
+     "en": "Booking opens with twelve stays"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "2015년 4월, 동창 모임에서 만난 두 친구와 회사를 세웠습니다. 돈을 버는 방법은 아직 없었습니다. 1년 반이 지난 2016년 10월에야 열두 곳의 스테이와 함께 예약을 열었습니다. 눈먼고래와 창신기지가 있었고, 부모님의 수화림과 제로플레이스도 있었습니다. 예약이 들어올 때마다 신기했습니다. 4년 전 친구들에게 늘어놓았던 이야기가 정말로 움직이고 있었습니다.",
+     "en": "In April 2015, I founded the company with the two friends from the reunion. We did not yet have a way to make money. It took another year and a half, until October 2016, to open booking, with twelve stays. BLINDWHALE and Chang-shin Creativehouse were among them, and so were my parents’ SOOHWARIM and ZEROPLACE. Every booking that came in felt like a small wonder. The story I had told my friends four years earlier was really coming to life."
+    }
+   },
+   {
+    "type": "q",
+    "text": {
+     "ko": "“남들과는 늘 다른 당신의 여행법”",
+     "en": "“Your way of travelling, always different from others.”"
+    },
+    "cite": {
+     "ko": "그때 스테이폴리오가 내건 문장",
+     "en": "The line STAYFOLIO used at the time"
+    }
+   },
+   {
+    "type": "h",
+    "year": {
+     "ko": "2018",
+     "en": "2018"
+    },
+    "text": {
+     "ko": "사람인 것을",
+     "en": "It is people"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "셋이서 시작한 회사는 4년 만에 열두 명이 되었습니다. 저는 각자 스스로 서면서도 서로 이어져 있는 회사를 꿈꿨습니다. 그런데 구조를 잘 짜는 것만으로는 되지 않았습니다. 2018년 새해 첫날 밤, 사진 한 장 없이 긴 일기를 썼습니다.",
+     "en": "The company that began with three had become twelve in four years. I dreamed of a company where each of us stood on our own and was still connected to the others. A well-made structure was not enough. On the night of New Year’s Day 2018, I wrote a long diary entry without a single photo."
+    }
+   },
+   {
+    "type": "q",
+    "text": {
+     "ko": "“시스템은 시스템일 뿐 진정 장소의 생기를 불어넣어주는 것은 사람인 것을 그 당연한 생각을 경험으로 깨닫고 있다.”",
+     "en": "“A system is only a system. What truly breathes life into a place is people. I am learning that obvious truth through experience.”"
+    },
+    "cite": {
+     "ko": "2018년 1월 1일",
+     "en": "January 1, 2018"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "그 일기에는 이런 질문도 있습니다. “그래서 우리 회사의 비전은 뭔가요?” 예전에는 제가 하던 질문이었는데, 어느새 제가 받고 있었습니다.",
+     "en": "The same entry holds this question: “So what is our company’s vision?” I used to be the one asking it. Somewhere along the way, I had become the one being asked."
+    }
+   },
+   {
+    "type": "h",
+    "year": {
+     "ko": "2019",
+     "en": "2019"
+    },
+    "text": {
+     "ko": "골목이 엘리베이터가 되는 호텔",
+     "en": "A hotel where the alley is the elevator"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "서촌에서 다섯 해를 지내는 동안 상상 하나가 자랐습니다. 위로 높이 올리는 대신 동네로 펼쳐진 호텔. 골목이 엘리베이터가 되고, 이웃의 식당과 카페가 호텔의 식당이 됩니다. 1937년에 지은 한옥은 누와라는 스테이가 되었습니다. 세 평 남짓한 한권의서점은 한 달에 책 한 권만 소개하면서, 동네에 묵는 손님을 맞았습니다. 이곳에서 체크인을 하고 골목을 걸어 방으로 갑니다.",
+     "en": "Over five years in Seochon, one idea kept growing: a hotel that spreads out through the neighbourhood instead of rising up. The alley becomes the elevator, and the neighbours’ restaurants and cafés become the hotel’s own. A hanok built in 1937 became a stay called Nuwa. Hankwon Bookstore, about ten square metres in size, introduced just one book a month and welcomed the guests staying in the neighbourhood. You check in there, then walk through the alleys to your room."
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "우리는 이 호텔을 서촌유희라고 불렀습니다. 집 한 채를 소개하던 일이 동네를 소개하는 일로 넓어졌습니다.",
+     "en": "We called this hotel Seochon Yuhui. What had begun as introducing a house widened into introducing a neighbourhood."
+    }
+   },
+   {
+    "type": "h",
+    "year": {
+     "ko": "2020 – 2023",
+     "en": "2020 – 2023"
+    },
+    "text": {
+     "ko": "가장 좋았던 해",
+     "en": "The best year"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "2020년 12월의 어느 새벽, 새로 만든 스테이폴리오를 여는 날이었습니다. 한숨도 자지 않고 시험을 거듭하다가 여섯 시 반에 이렇게 적었습니다.",
+     "en": "Early one morning in December 2020, we were about to open the new STAYFOLIO. After a night of testing without any sleep, I wrote this at half past six."
+    }
+   },
+   {
+    "type": "q",
+    "text": {
+     "ko": "“정말 살아있음을 느끼는 내가 왜 세상에 태어났는지 선명하게 느끼게 해주는 새벽의 시간.”",
+     "en": "“The hours of dawn that make me feel truly alive, and show me so clearly why I was born into this world.”"
+    },
+    "cite": {
+     "ko": "2020년 12월 4일",
+     "en": "December 4, 2020"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "멀리 떠날 수 없던 그 시절, 많은 분이 가까운 스테이를 찾아주셨습니다. 함께 일하는 사람은 일흔 명을 넘었습니다. 그러다 2023년, 해외여행이 다시 열리자 사정이 달라졌습니다. 늘어난 사람과 공간을 그대로 꾸려가는 일이 무거워졌습니다.",
+     "en": "In those days when no one could go far, many people came looking for stays close by. More than seventy of us were working together. Then, in 2023, travel abroad opened up again and things changed. Carrying all the people and spaces we had added became heavy."
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "잘될 때는 무엇이 우리 실력이고 무엇이 시절의 도움인지 구분하기 어려웠습니다. 너무 많은 판단이 저 한 사람에게 모여 있었다는 것도 뒤늦게 보였습니다. 돌아보면 가장 좋았던 해가 가장 위험했던 해였습니다.",
+     "en": "While things were going well, it was hard to tell what was our own skill and what was the help of the times. Only later did I see that too many decisions had gathered on me alone. Looking back, the best year was also the most dangerous one."
+    }
+   },
+   {
+    "type": "h",
+    "year": {
+     "ko": "2024",
+     "en": "2024"
+    },
+    "text": {
+     "ko": "호랑이에서 내려오다",
+     "en": "Getting off the tiger"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "오래 붙들고 있던 질문이 있습니다. 10년 뒤에도 파인 스테이라는 말이 살아 있으려면, 누가 이 브랜드를 들고 있어야 할까. 그 답에 제가 꼭 들어가지 않아도 된다는 것을 받아들이기까지 시간이 필요했습니다.",
+     "en": "There was a question I had held on to for a long time. For the words fine stay to still be alive in ten years, who should be holding this brand? It took time to accept that the answer did not have to include me."
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "마음을 정하고 가장 먼저 이야기한 사람은 아내였습니다.",
+     "en": "When I had made up my mind, the first person I told was my wife."
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "2024년 7월, 저는 대표 자리에서 물러났습니다. 믿기지 않던 송별회에서 롤링페이퍼를 받았습니다. 떠난다는 소식을 전하는 글 끝에는 ‘딸을 시집보내는 마음’이라는 말을 달아두었습니다.",
+     "en": "In July 2024, I stepped down as CEO. At a farewell party that did not feel real, I was handed a sheet of paper filled with everyone’s messages. At the end of the post that shared the news, I wrote that it felt like seeing a daughter off to be married."
+    }
+   },
+   {
+    "type": "q",
+    "text": {
+     "ko": "“10년 전, 아이폰4를 보며 모바일 혁명이라는 호랑이에 올라타고 싶었는데요, 이제는 호랑이에서 내려와 새로운 변화와 관계의 물결을 느리게 지켜보며 다가올 기회를 기다려보려 합니다.”",
+     "en": "“Ten years ago, looking at an iPhone 4, I wanted to climb onto the tiger called the mobile revolution. Now I would like to get off the tiger, slowly watch a new wave of change and relationships, and wait for the next chance to come.”"
+    },
+    "cite": {
+     "ko": "2024년 8월, 스테이폴리오를 떠나며",
+     "en": "August 2024, leaving STAYFOLIO"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "그 선택을 후회하지 않습니다. 지금은 까다로운 고객이자 팬으로 스테이폴리오를 지켜보고 있습니다.",
+     "en": "I do not regret that choice. These days I watch STAYFOLIO as a demanding customer and a fan."
+    }
+   },
+   {
+    "type": "h",
+    "year": {
+     "ko": "그 뒤",
+     "en": "After that"
+    },
+    "text": {
+     "ko": "다시, 제로플레이스에서",
+     "en": "Back at ZEROPLACE"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "물러난 뒤, 무엇을 계속하고 싶은지 스스로 물었습니다. 저는 여전히 손님을 맞고, 다녀온 공간을 글로 적고, 만든 사람에게 처음을 묻는 일이 좋았습니다. 블로그의 한 코너에서 하던 바로 그 일들입니다.",
+     "en": "After stepping down, I asked myself what I wanted to keep doing. I still loved welcoming guests, writing about the places I had been, and asking the people who made them how it began. They were the very things I used to do in a corner of my blog."
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "제로플레이스에 가면 지랩과 스테이폴리오를 시작하던 때의 초심이 돌아옵니다. 부모님이 그곳에서 카페에 새로 도전하셨듯, 저도 다시 시작했습니다. 저마다 스스로 서서 일하되 하나의 미감으로 이어지는 레이블, 아키레이블입니다.",
+     "en": "At ZEROPLACE, the spirit we had when we started Z_Lab and STAYFOLIO comes back to me. Just as my parents took on something new there with their café, I started again too. ARCHILABLE is a label where each of us works on our own two feet, joined by one sense of beauty."
+    }
+   },
+   {
+    "type": "h",
+    "year": {
+     "ko": "지금",
+     "en": "Now"
+    },
+    "text": {
+     "ko": "홍제천 옆 작업실",
+     "en": "A studio by the Hongjecheon stream"
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "회사를 떠나고 2년을 쉰 뒤, 홍제천 옆에 작은 작업실을 만들었습니다.",
+     "en": "After two years of rest from the company, I made a small studio beside the Hongjecheon stream."
+    }
+   },
+   {
+    "type": "p",
+    "text": {
+     "ko": "돌아보니 좋은 공간에는 늘 좋은 사람이 있었습니다. 이제 그 사람들을 만나고, 함께 공간을 만들려고 합니다. 처음부터 잘할 수는 없겠지만, 중요한 건 시작했다는 것이라고 믿습니다.",
+     "en": "Looking back, wherever there was a good space, there was always a good person. Now I want to meet those people and make spaces with them. I won’t do everything well from the start, but I believe what matters is that I have begun."
+    }
+   },
+   {
+    "type": "last",
+    "text": {
+     "ko": "작게, 오래, 재밌게.",
+     "en": "STAY SMALL. GO LONG. HAVE FUN."
+    }
+   }
+  ],
+  "fold": {
+   "ko": "접기",
+   "en": "Close the story"
+  },
+  "note": {
+   "ko": "",
+   "en": "Quotations are translated from the original Korean."
+  }
+ },
+ "stays": [
+  {
+   "id": "soohwarim",
+   "name": "SOOHWARIM",
+   "sub": "A Garden of Time.",
+   "meta": {
+    "ko": "Seosan · 4 Rooms · 2–4 Guests · 15:00–11:00",
+    "en": "Seosan · 4 Rooms · 2–4 Guests · 15:00–11:00"
+   },
+   "region": "Seosan",
+   "hero": "soohwarim-hero.jpg",
+   "card": "soohwarim-hero.jpg",
+   "sections": [
+    {
+     "label": "THE STORY",
+     "lead": {
+      "ko": "부모님이 오래 가꾼 정원",
+      "en": "A garden my parents have tended for years"
+     },
+     "text": {
+      "ko": "서산 해미, 황락호수와 가야산 사이에 부모님이 오랜 시간 가꿔 온 정원이 있습니다. 계절마다 꽃이 피고 지고, 나무는 천천히 자랍니다. 수화림은 이 정원 곁에서 잠시 일상을 멈추는 곳입니다. 공간은 만드는 일만큼 가꾸는 일이 중요하다는 것을, 이 정원이 보여 줍니다.",
+      "en": "In Haemi, Seosan, between Hwangnak Lake and Mount Gaya, is a garden my parents have tended for many years. Flowers come and go with each season, and the trees grow slowly. SOOHWARIM is a place beside this garden to let everyday life pause for a while. The garden shows that tending a space matters as much as making one."
+     }
+    },
+    {
+     "label": "THE SPACE",
+     "lead": {
+      "ko": "하나의 정원, 네 개의 풍경",
+      "en": "One garden, four views"
+     },
+     "text": {
+      "ko": "네 객실이 같은 정원을 서로 다른 자리에서 바라봅니다.",
+      "en": "Four rooms look out on the same garden, each from its own place."
+     },
+     "rooms": [
+      {
+       "name": {
+        "ko": "The Lake",
+        "en": "The Lake"
+       },
+       "text": {
+        "ko": "황락호수를 마주한 방입니다. 호수를 향한 테라스와 개인 스파가 있습니다.",
+        "en": "Faces Hwangnak Lake, with a terrace toward the water and a private spa."
+       }
+      },
+      {
+       "name": {
+        "ko": "Flower 1",
+        "en": "Flower 1"
+       },
+       "text": {
+        "ko": "붉은 빛깔의 복층입니다. 데크와 노천탕에서 가야산을 가까이 봅니다.",
+        "en": "A duplex in red. From the deck and the open-air bath, Mount Gaya feels close."
+       }
+      },
+      {
+       "name": {
+        "ko": "Flower 2",
+        "en": "Flower 2"
+       },
+       "text": {
+        "ko": "오렌지빛 복층입니다. 개별 데크와 노천탕이 정원 쪽으로 열려 있습니다.",
+        "en": "A duplex in orange. Its own deck and open-air bath open toward the garden."
+       }
+      },
+      {
+       "name": {
+        "ko": "The Forest",
+        "en": "The Forest"
+       },
+       "text": {
+        "ko": "높은 천장의 침실과 숲을 향한 중정, 숲에 둘러싸인 노천탕이 있습니다.",
+        "en": "A high-ceilinged bedroom, a courtyard facing the woods, and an open-air bath surrounded by trees."
+       }
+      }
+     ],
+     "gallery": [
+      "soohwarim-space-01.jpg",
+      "soohwarim-space-02.jpg",
+      "soohwarim-space-04.jpg",
+      "soohwarim-space-05.jpg",
+      "soohwarim-space-06.jpg",
+      "soohwarim-space-07.jpg",
+      "soohwarim-space-08.jpg",
+      "soohwarim-space-09.jpg",
+      "soohwarim-space-10.jpg",
+      "soohwarim-space-11.jpg",
+      "soohwarim-space-12.jpg"
+     ]
+    },
+    {
+     "label": "THE EXPERIENCE",
+     "lead": {
+      "ko": "정원 곁의 하루",
+      "en": "A day beside the garden"
+     },
+     "text": {
+      "ko": "호수를 바라보며 하루를 열고, 숲 옆에서 몸을 데우고, 계절이 바뀐 정원을 걷습니다. 서두를 일 없이 정원의 시간에 맞춰 머뭅니다.",
+      "en": "Begin the day looking at the lake, warm yourself beside the woods, and walk a garden changed by the season. There is nothing to hurry for. You stay on the garden’s time."
+     },
+     "gallery": [
+      "soohwarim-day-01.jpg",
+      "soohwarim-day-02.jpg",
+      "soohwarim-day-03.jpg",
+      "soohwarim-day-04.jpg",
+      "soohwarim-day-05.jpg",
+      "soohwarim-day-06.jpg",
+      "soohwarim-day-07.jpg",
+      "soohwarim-day-08.jpg"
+     ]
+    },
+    {
+     "label": "THE ARCHIVE",
+     "lead": {
+      "ko": "정원이 집이 되기까지",
+      "en": "How a garden became a house"
+     },
+     "text": {
+      "ko": "2007년 여름 설계를 시작해 2008년 3월부터 집을 지었고, 2008년 12월 수화림으로 문을 열었습니다. 2009년 젊은 건축가상을 받았습니다.",
+      "en": "Design began in the summer of 2007 and construction in March 2008. It opened as SOOHWARIM in December 2008, and received the Korean Young Architect Award in 2009."
+     },
+     "gallery": [
+      "soohwarim-archive-01.jpg",
+      "soohwarim-archive-02.jpg",
+      "soohwarim-archive-03.jpg",
+      "soohwarim-archive-04.jpg",
+      "soohwarim-archive-05.jpg",
+      "soohwarim-archive-06.jpg"
+     ]
+    }
+   ],
+   "visit": {
+    "lead": {
+     "ko": "Experience the Place.",
+     "en": "Experience the Place."
+    },
+    "text": {
+     "ko": "수화림의 이야기를 직접 경험해 보세요.",
+     "en": "Come and experience the story of SOOHWARIM for yourself."
+    }
+   },
+   "buttons": [
+    {
+     "title": {
+      "ko": "Official Website",
+      "en": "Official Website"
+     },
+     "text": {
+      "ko": "수화림 공식 홈페이지",
+      "en": "SOOHWARIM’s own site, in Korean"
+     },
+     "href": {
+      "ko": "https://soohwarim.com/",
+      "en": "https://soohwarim.com/"
+     }
+    },
+    {
+     "title": {
+      "ko": "Instagram",
+      "en": "Instagram"
+     },
+     "text": {
+      "ko": "수화림의 일상과 계절의 이야기",
+      "en": "Everyday life and seasons at SOOHWARIM"
+     },
+     "href": {
+      "ko": "https://www.instagram.com/soohwarim/",
+      "en": "https://www.instagram.com/soohwarim/"
+     }
+    },
+    {
+     "title": {
+      "ko": "Book Your Stay",
+      "en": "Book Your Stay"
+     },
+     "text": {
+      "ko": "스테이폴리오 객실 안내 및 예약",
+      "en": "Rooms and booking on STAYFOLIO"
+     },
+     "href": {
+      "ko": "https://www.stayfolio.com/findstay/soohwarim",
+      "en": "https://www.stayfolio.com/en/findstay/soohwarim"
+     },
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "zeroplace",
+   "name": "ZEROPLACE",
+   "sub": "The Beauty of Emptiness.",
+   "meta": {
+    "ko": "Seosan · 5 Rooms · 2–3 Guests · 16:00–12:00",
+    "en": "Seosan · 5 Rooms · 2–3 Guests · 16:00–12:00"
+   },
+   "region": "Seosan",
+   "hero": "zeroplace-hero.jpg",
+   "card": "zeroplace-hero.jpg",
+   "sections": [
+    {
+     "label": "THE STORY",
+     "lead": {
+      "ko": "비움에서 발견한 풍요로움",
+      "en": "Richness found in emptiness"
+     },
+     "text": {
+      "ko": "가족이 오랫동안 식당을 운영하며 살던 건물입니다. 예전 공간의 흔적은 남기고, 황락호수 쪽으로 창과 테라스를 새로 내며 식당은 머무는 집이 되었습니다. 무언가를 더하기보다 덜어내고, 아무것도 하지 않아도 되는 시간을 남겨 두었습니다.",
+      "en": "This is the building where our family lived and ran a restaurant for many years. We kept the traces of what it had been and opened new windows and terraces toward Hwangnak Lake, and the restaurant became a house to stay in. Rather than add, we took away, and left time in which there is nothing you have to do."
+     }
+    },
+    {
+     "label": "THE SPACE",
+     "lead": {
+      "ko": "호수와 마주한 고요한 건축",
+      "en": "Quiet architecture facing the lake"
+     },
+     "text": {
+      "ko": "군더더기를 덜어낸 단순한 건축입니다. 창 너머 호수와 산, 하루의 빛과 계절이 공간의 일부가 됩니다.",
+      "en": "Simple architecture with nothing extra. The lake and mountains beyond the window, the day’s light and the seasons become part of the space."
+     },
+     "rooms": [
+      {
+       "name": {
+        "ko": "+01",
+        "en": "+01"
+       },
+       "text": {
+        "ko": "2층, 호수를 바라보는 방입니다. 자작나무 평상과 창가의 오픈 배스가 있습니다.",
+        "en": "A second-floor room that looks out on the lake, with a birch platform and an open bath by the window."
+       }
+      },
+      {
+       "name": {
+        "ko": "+02",
+        "en": "+02"
+       },
+       "text": {
+        "ko": "ㄱ자로 꺾인 평면이라 시야가 길게 열립니다. 호수 쪽 오픈 배스와 개별 테라스가 있습니다.",
+        "en": "An L-shaped plan opens a long line of sight. It has an open bath on the lake side and its own terrace."
+       }
+      },
+      {
+       "name": {
+        "ko": "+03",
+        "en": "+03"
+       },
+       "text": {
+        "ko": "짧은 미로를 지나 창 너머 자연과 마주합니다. 둘이 함께 쓰는 욕조가 있습니다.",
+        "en": "Pass through a short maze and meet the landscape beyond the window. The bath is made for two."
+       }
+      },
+      {
+       "name": {
+        "ko": "+10",
+        "en": "+10"
+       },
+       "text": {
+        "ko": "3층, 가장 높은 자리의 방입니다. 아일랜드 주방이 있어 집처럼 머뭅니다.",
+        "en": "On the third floor, the highest room in the house. With an island kitchen, it feels like staying at home."
+       }
+      },
+      {
+       "name": {
+        "ko": "+20",
+        "en": "+20"
+       },
+       "text": {
+        "ko": "침실 두 개와 거실, 전용 주방을 갖춘 가장 넓은 방입니다.",
+        "en": "The largest room, with two bedrooms, a living room and its own kitchen."
+       }
+      }
+     ],
+     "gallery": [
+      "zeroplace-space-01.jpg",
+      "zeroplace-space-02.jpg",
+      "zeroplace-space-03.jpg",
+      "zeroplace-space-04.jpg",
+      "zeroplace-space-05.jpg",
+      "zeroplace-space-06.jpg",
+      "zeroplace-space-07.jpg",
+      "zeroplace-space-08.jpg"
+     ]
+    },
+    {
+     "label": "THE EXPERIENCE",
+     "lead": {
+      "ko": "0으로 돌아가는 시간",
+      "en": "Time to return to zero"
+     },
+     "text": {
+      "ko": "모든 것을 내려놓고 0으로 돌아가는 곳입니다. 호수를 바라보고, 몸을 담그고, 창가에서 함께 밥을 먹으며 조용히 하루를 보냅니다.",
+      "en": "A place to put everything down and go back to zero. Look out at the lake, sink into the bath, share a meal by the window, and let the day pass quietly."
+     },
+     "gallery": [
+      "zeroplace-day-01.jpg",
+      "zeroplace-day-02.jpg",
+      "zeroplace-day-03.jpg",
+      "zeroplace-day-04.jpg",
+      "zeroplace-day-05.jpg",
+      "zeroplace-day-06.jpg",
+      "zeroplace-day-07.jpg",
+      "zeroplace-day-08.jpg"
+     ]
+    },
+    {
+     "label": "THE ARCHIVE",
+     "lead": {
+      "ko": "식당이 머무는 집이 되기까지",
+      "en": "How a restaurant became a house to stay in"
+     },
+     "text": {
+      "ko": "가족이 운영하던 식당 영가든을 고쳐 2011년 12월 제로플레이스로 문을 열었습니다.",
+      "en": "We renovated the restaurant our family had run and opened it as ZEROPLACE in December 2011."
+     },
+     "gallery": [
+      "zeroplace-archive-01.jpg",
+      "zeroplace-archive-02.jpg",
+      "zeroplace-archive-03.jpg",
+      "zeroplace-archive-04.jpg",
+      "zeroplace-archive-05.jpg",
+      "zeroplace-archive-06.jpg",
+      "zeroplace-archive-07.jpg",
+      "zeroplace-archive-08.jpg",
+      "zeroplace-archive-09.jpg",
+      "zeroplace-archive-10.jpg",
+      "zeroplace-archive-11.jpg"
+     ]
+    }
+   ],
+   "visit": {
+    "lead": {
+     "ko": "Experience the Place.",
+     "en": "Experience the Place."
+    },
+    "text": {
+     "ko": "제로플레이스의 이야기를 직접 경험해 보세요.",
+     "en": "Come and experience the story of ZEROPLACE for yourself."
+    }
+   },
+   "buttons": [
+    {
+     "title": {
+      "ko": "Official Website",
+      "en": "Official Website"
+     },
+     "text": {
+      "ko": "제로플레이스 공식 홈페이지",
+      "en": "ZEROPLACE’s own site, in Korean"
+     },
+     "href": {
+      "ko": "https://zeroplace.co.kr/",
+      "en": "https://zeroplace.co.kr/"
+     }
+    },
+    {
+     "title": {
+      "ko": "Instagram",
+      "en": "Instagram"
+     },
+     "text": {
+      "ko": "공간의 일상과 새로운 소식",
+      "en": "Everyday scenes and news"
+     },
+     "href": {
+      "ko": "https://www.instagram.com/zeroplace/",
+      "en": "https://www.instagram.com/zeroplace/"
+     }
+    },
+    {
+     "title": {
+      "ko": "Book Your Stay",
+      "en": "Book Your Stay"
+     },
+     "text": {
+      "ko": "스테이폴리오 예약 및 객실 안내",
+      "en": "Rooms and booking on STAYFOLIO"
+     },
+     "href": {
+      "ko": "https://www.stayfolio.com/findstay/zeroplace",
+      "en": "https://www.stayfolio.com/en/findstay/zeroplace"
+     },
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "blindwhale",
+   "name": "BLINDWHALE",
+   "sub": "Where Time Remains.",
+   "meta": {
+    "ko": "Jeju Jocheon · Max 5 · 16:00–11:00",
+    "en": "Jocheon, Jeju · Max 5 · 16:00–11:00"
+   },
+   "region": "Jeju",
+   "hero": "blindwhale-hero.jpg",
+   "card": "blindwhale-hero.jpg",
+   "sections": [
+    {
+     "label": "THE STORY",
+     "lead": {
+      "ko": "제주의 오래된 시간에 머물다",
+      "en": "Staying in Jeju’s old time"
+     },
+     "text": {
+      "ko": "백 년 넘게 제주의 바람과 사람들의 삶을 품어 온 돌집입니다. 지난 흔적을 지우지 않고 남긴 채, 그 위에 새로운 쓰임을 더했습니다. 오래된 공간이 새로운 삶을 만나는 곳, 눈먼고래입니다. 오래된 집이 눈먼고래가 되기까지의 변화는 시간과 사람이 함께 만들었습니다.",
+      "en": "A stone house that has held Jeju’s wind and people’s lives for more than a hundred years. We left the traces of the past where they were and added a new use on top. BLINDWHALE is where an old space meets a new life. Time and people together made the change from old house to BLINDWHALE."
+     }
+    },
+    {
+     "label": "THE SPACE",
+     "lead": {
+      "ko": "두 채의 돌집, 두 개의 마당",
+      "en": "Two stone houses, two yards"
+     },
+     "text": {
+      "ko": "돌집 두 채와 마당 두 곳으로 이뤄져 있습니다. 집과 마당을 오가는 동안 제주의 빛과 바람, 느린 속도를 만납니다.",
+      "en": "There are two stone houses and two yards. Moving between them, you meet Jeju’s light, its wind and its slow pace."
+     },
+     "gallery": [
+      "blindwhale-space-01.jpg",
+      "blindwhale-space-02.jpg",
+      "blindwhale-space-03.jpg",
+      "blindwhale-space-04.jpg",
+      "blindwhale-space-05.jpg",
+      "blindwhale-space-06.jpg",
+      "blindwhale-space-07.jpg"
+     ]
+    },
+    {
+     "label": "THE EXPERIENCE",
+     "lead": {
+      "ko": "돌집의 고요함 속에서",
+      "en": "In the quiet of a stone house"
+     },
+     "text": {
+      "ko": "서두를 일 없이, 돌집의 고요함 속에서 제주를 천천히 경험합니다.",
+      "en": "With nothing to hurry for, take in Jeju slowly from the quiet of the stone house."
+     },
+     "gallery": [
+      "blindwhale-day-01.jpg",
+      "blindwhale-day-02.jpg",
+      "blindwhale-day-03.jpg",
+      "blindwhale-day-04.jpg",
+      "blindwhale-day-05.jpg",
+      "blindwhale-day-06.jpg",
+      "blindwhale-day-07.jpg"
+     ]
+    },
+    {
+     "label": "THE ARCHIVE",
+     "lead": {
+      "ko": "오래된 집이 눈먼고래가 되기까지",
+      "en": "How an old house became BLINDWHALE"
+     },
+     "text": {
+      "ko": "2014년 3월 프로젝트를 시작해, 조천리의 오래된 돌집을 고쳐 2014년 9월 눈먼고래로 문을 열었습니다.",
+      "en": "The project began in March 2014. We restored an old stone house in Jocheon-ri and opened it as BLINDWHALE in September 2014."
+     },
+     "gallery": [
+      "blindwhale-archive-01.jpg",
+      "blindwhale-archive-02.jpg",
+      "blindwhale-archive-03.jpg",
+      "blindwhale-archive-04.jpg",
+      "blindwhale-archive-05.jpg",
+      "blindwhale-archive-06.jpg",
+      "blindwhale-archive-07.jpg"
+     ]
+    }
+   ],
+   "visit": {
+    "lead": {
+     "ko": "Experience the Place.",
+     "en": "Experience the Place."
+    },
+    "text": {
+     "ko": "눈먼고래의 이야기를 직접 경험해 보세요.",
+     "en": "Come and experience the story of BLINDWHALE for yourself."
+    }
+   },
+   "buttons": [
+    {
+     "title": {
+      "ko": "Official Website",
+      "en": "Official Website"
+     },
+     "text": {
+      "ko": "눈먼고래 공식 홈페이지",
+      "en": "BLINDWHALE’s own site, in Korean"
+     },
+     "href": {
+      "ko": "https://blindwhale.co.kr/",
+      "en": "https://blindwhale.co.kr/"
+     }
+    },
+    {
+     "title": {
+      "ko": "Instagram",
+      "en": "Instagram"
+     },
+     "text": {
+      "ko": "공간의 일상과 새로운 소식",
+      "en": "Everyday scenes and news"
+     },
+     "href": {
+      "ko": "https://www.instagram.com/blindwhales/",
+      "en": "https://www.instagram.com/blindwhales/"
+     }
+    },
+    {
+     "title": {
+      "ko": "Book Your Stay",
+      "en": "Book Your Stay"
+     },
+     "text": {
+      "ko": "스테이폴리오 예약 및 객실 안내",
+      "en": "Rooms and booking on STAYFOLIO"
+     },
+     "href": {
+      "ko": "https://www.stayfolio.com/findstay/blindwhale",
+      "en": "https://www.stayfolio.com/en/findstay/blindwhale"
+     },
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "jocheonmasil",
+   "name": "JOCHEONMASIL",
+   "sub": "The Art of Slowing Down.",
+   "meta": {
+    "ko": "Jeju Jocheon · Max 6 · 17:00–12:00",
+    "en": "Jocheon, Jeju · Max 6 · 17:00–12:00"
+   },
+   "region": "Jeju",
+   "hero": "jocheonmasil-hero.jpg",
+   "card": "jocheonmasil-hero.jpg",
+   "sections": [
+    {
+     "label": "THE STORY",
+     "lead": {
+      "ko": "오래된 집에서 되찾는 일상의 감각",
+      "en": "Finding the feel of everyday life in an old house"
+     },
+     "text": {
+      "ko": "제주 조천의 오래된 집입니다. 안거리와 밖거리, 그 사이 마당에 제주 사람들이 살아온 방식이 남아 있습니다. 특별한 무언가를 하지 않아도 하루가 채워지고, 잊고 지낸 일상의 감각이 천천히 돌아옵니다.",
+      "en": "An old house in Jocheon, Jeju. The way Jeju people have lived remains in its angeori and bakkgeori, the inner and outer houses, and in the yard between them. The day fills up without doing anything special, and a forgotten feel for everyday life slowly comes back."
+     }
+    },
+    {
+     "label": "THE SPACE",
+     "lead": {
+      "ko": "제주의 시간과 오늘의 쓰임",
+      "en": "Jeju’s time, today’s use"
+     },
+     "text": {
+      "ko": "제주 돌집의 구조는 지키고, 머물기 편하게 다듬었습니다.",
+      "en": "We kept the structure of a Jeju stone house and refined it to be comfortable to stay in."
+     },
+     "rooms": [
+      {
+       "name": {
+        "ko": "마당",
+        "en": "Madang, the yard"
+       },
+       "text": {
+        "ko": "안거리와 밖거리, 고팡을 잇는 조천마실의 중심입니다.",
+        "en": "The heart of JOCHEONMASIL, joining the angeori, bakkgeori and gopang."
+       }
+      },
+      {
+       "name": {
+        "ko": "안거리",
+        "en": "Angeori, the inner house"
+       },
+       "text": {
+        "ko": "부모가 살던 채입니다. 네 사람이 머무는 침실과 오래된 나무 마루가 있습니다.",
+        "en": "The house where the parents lived. It has bedrooms for four and an old wooden floor."
+       }
+      },
+      {
+       "name": {
+        "ko": "밖거리",
+        "en": "Bakkgeori, the outer house"
+       },
+       "text": {
+        "ko": "자녀가 지내던 채입니다. 두 사람을 위한 침실과 함께 모이는 다이닝이 있습니다.",
+        "en": "The house where the children lived. It has a bedroom for two and a dining room to gather in."
+       }
+      },
+      {
+       "name": {
+        "ko": "정지",
+        "en": "Jeongji, the kitchen"
+       },
+       "text": {
+        "ko": "부엌을 뜻하는 제주말입니다. 옹기와 유기 식기, 제주에서 만든 칼을 갖췄습니다.",
+        "en": "Jeongji is the Jeju word for kitchen. It is stocked with onggi pottery, brass tableware and knives made in Jeju."
+       }
+      },
+      {
+       "name": {
+        "ko": "고팡",
+        "en": "Gopang, the storehouse"
+       },
+       "text": {
+        "ko": "옛 곳간을 온욕 공간으로 고쳤고, 2025년 말 새로 단장했습니다.",
+        "en": "The old storehouse, now a room for warm baths, newly refurbished in late 2025."
+       }
+      }
+     ],
+     "gallery": [
+      "jocheonmasil-space-01.jpg",
+      "jocheonmasil-space-02.jpg",
+      "jocheonmasil-space-04.jpg",
+      "jocheonmasil-space-05.jpg",
+      "jocheonmasil-space-07.jpg",
+      "jocheonmasil-space-08.jpg",
+      "jocheonmasil-space-09.jpg"
+     ]
+    },
+    {
+     "label": "THE EXPERIENCE",
+     "lead": {
+      "ko": "느리고 깊은 머무름",
+      "en": "A slow, deep stay"
+     },
+     "text": {
+      "ko": "정해진 프로그램이 아니라, 스스로를 돌보는 시간입니다. 따뜻한 물에 몸을 담그고, 싱잉볼 소리에 마음을 내려놓고, 마당에서 바람과 햇살을 맞습니다.",
+      "en": "This is not a set programme but time to look after yourself. Sink into warm water, let your mind settle to the sound of a singing bowl, and take in the wind and sun in the yard."
+     },
+     "tags": {
+      "ko": "온수욕 · 싱잉볼 · 마당의 시간 · 제주 산책",
+      "en": "Warm bath · Singing bowl · Time in the yard · Walks in Jeju"
+     },
+     "gallery": [
+      "jocheonmasil-day-01.jpg",
+      "jocheonmasil-day-02.jpg",
+      "jocheonmasil-day-03.jpg",
+      "jocheonmasil-day-04.jpg"
+     ]
+    }
+   ],
+   "visit": {
+    "lead": {
+     "ko": "Experience the Place.",
+     "en": "Experience the Place."
+    },
+    "text": {
+     "ko": "조천마실의 이야기를 직접 경험해 보세요.",
+     "en": "Come and experience the story of JOCHEONMASIL for yourself."
+    }
+   },
+   "buttons": [
+    {
+     "title": {
+      "ko": "Official Website",
+      "en": "Official Website"
+     },
+     "text": {
+      "ko": "조천마실 공식 홈페이지",
+      "en": "JOCHEONMASIL’s own site, in Korean"
+     },
+     "href": {
+      "ko": "https://jocheonmasil.co.kr/",
+      "en": "https://jocheonmasil.co.kr/"
+     }
+    },
+    {
+     "title": {
+      "ko": "Instagram",
+      "en": "Instagram"
+     },
+     "text": {
+      "ko": "공간의 일상과 새로운 소식",
+      "en": "Everyday scenes and news"
+     },
+     "href": {
+      "ko": "https://www.instagram.com/jocheonmasil/",
+      "en": "https://www.instagram.com/jocheonmasil/"
+     }
+    },
+    {
+     "title": {
+      "ko": "Book Your Stay",
+      "en": "Book Your Stay"
+     },
+     "text": {
+      "ko": "스테이폴리오 예약 및 객실 안내",
+      "en": "Rooms and booking on STAYFOLIO"
+     },
+     "href": {
+      "ko": "https://www.stayfolio.com/findstay/jocheonmasil",
+      "en": "https://www.stayfolio.com/en/findstay/jocheonmasil"
+     },
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "nomore",
+   "name": "NOMORE",
+   "sub": "Nothing is More.",
+   "meta": {
+    "ko": "Seoul Yeonhui · 2 Guests · 16:00–11:00",
+    "en": "Yeonhui, Seoul · 2 Guests · 16:00–11:00"
+   },
+   "region": "Seoul",
+   "hero": "nomore-hero.jpg",
+   "card": "nomore-hero.jpg",
+   "sections": [
+    {
+     "label": "THE STORY",
+     "lead": {
+      "ko": "도시에서 발견한 나만의 작은 거처",
+      "en": "A small home of your own, found in the city"
+     },
+     "text": {
+      "ko": "익숙한 도시에서 잠시 여행자가 되는 곳입니다. 멀리 가지 않아도, 일상과 여행의 경계에서 새로운 하루를 만납니다. 노모어는 도시를 조금 다른 시선으로 바라보는 작은 집입니다.",
+      "en": "A place to become a traveller for a while in a city you know. Without going far, you meet a new day on the line between everyday life and travel. NOMORE is a small house that looks at the city a little differently."
+     }
+    },
+    {
+     "label": "THE SPACE",
+     "lead": {
+      "ko": "연희동의 두 공간",
+      "en": "Two spaces in Yeonhui-dong"
+     },
+     "text": {
+      "ko": "연희동의 일상과 분위기를 담은 두 공간입니다.",
+      "en": "Two spaces that hold the daily life and mood of Yeonhui-dong."
+     },
+     "rooms": [
+      {
+       "name": {
+        "ko": "1F",
+        "en": "1F"
+       },
+       "text": {
+        "ko": "NOMORE",
+        "en": "NOMORE"
+       }
+      },
+      {
+       "name": {
+        "ko": "2F",
+        "en": "2F"
+       },
+       "text": {
+        "ko": "NOMORE WANDER",
+        "en": "NOMORE WANDER"
+       }
+      }
+     ],
+     "gallery": [
+      "nomore-space-01.jpg",
+      "nomore-space-02.jpg",
+      "nomore-space-03.jpg",
+      "nomore-space-04.jpg",
+      "nomore-space-05.jpg",
+      "nomore-space-06.jpg",
+      "nomore-space-07.jpg",
+      "nomore-space-08.jpg",
+      "nomore-space-09.jpg"
+     ]
+    },
+    {
+     "label": "THE EXPERIENCE",
+     "lead": {
+      "ko": "연희동을 걷는 하루",
+      "en": "A day walking Yeonhui-dong"
+     },
+     "text": {
+      "ko": "커피로 하루를 열고, 동네를 걷고, 작은 가게를 찾아냅니다. 그렇게 잠시 연희동의 여행자가 됩니다.",
+      "en": "Begin the day with coffee, walk the neighbourhood and find its small shops. For a while, you become a traveller in Yeonhui-dong."
+     },
+     "gallery": [
+      "nomore-day-01.jpg",
+      "nomore-day-02.jpg"
+     ]
+    }
+   ],
+   "visit": {
+    "lead": {
+     "ko": "Stay in Yeonhui.",
+     "en": "Stay in Yeonhui."
+    },
+    "text": {
+     "ko": "연희동에서 잠시 여행자가 되어 보세요.",
+     "en": "Become a traveller in Yeonhui-dong for a while."
+    }
+   },
+   "buttons": [
+    {
+     "title": {
+      "ko": "Official Website",
+      "en": "Official Website"
+     },
+     "text": {
+      "ko": "노모어 공식 홈페이지",
+      "en": "NOMORE’s own site, in English"
+     },
+     "href": {
+      "ko": "https://nomore.archilable.com/",
+      "en": "https://nomore.archilable.com/en/"
+     }
+    },
+    {
+     "title": {
+      "ko": "Instagram",
+      "en": "Instagram"
+     },
+     "text": {
+      "ko": "@nomore_wander",
+      "en": "@nomore_wander"
+     },
+     "href": {
+      "ko": "https://www.instagram.com/nomore_wander/",
+      "en": "https://www.instagram.com/nomore_wander/"
+     }
+    },
+    {
+     "title": {
+      "ko": "STAYFOLIO",
+      "en": "STAYFOLIO"
+     },
+     "text": {
+      "ko": "예약 및 객실 안내",
+      "en": "Rooms and booking"
+     },
+     "href": {
+      "ko": "https://www.stayfolio.com/findstay/nomore",
+      "en": "https://www.stayfolio.com/en/findstay/nomore"
+     },
+     "main": true
+    }
+   ]
+  }
+ ],
+ "founder": {
+  "label": "FOUNDER",
+  "name": "Benny Lee",
+  "sub": {
+   "ko": "이상묵",
+   "en": "LEE SANG MUK"
+  },
+  "role": "Founder of ARCHILABLE &amp; STAYFOLIO",
+  "journeyLabel": "SELECTED JOURNEY",
+  "journey": [
+   [
+    "2008",
+    "SOOHWARIM",
+    {
+     "ko": "공간의 시작",
+     "en": "Where it began"
+    }
+   ],
+   [
+    "2011",
+    "ZEROPLACE",
+    {
+     "ko": "비움의 철학",
+     "en": "A philosophy of emptiness"
+    }
+   ],
+   [
+    "2014",
+    "BLINDWHALE",
+    {
+     "ko": "오래된 공간의 재생",
+     "en": "New life for an old space"
+    }
+   ],
+   [
+    "2014",
+    "Z_Lab",
+    {
+     "ko": "공간 디자인 그룹 공동 창업",
+     "en": "Co-founded a space design group"
+    }
+   ],
+   [
+    "2015",
+    "STAYFOLIO",
+    {
+     "ko": "파인스테이 플랫폼 창업",
+     "en": "Founded a platform for fine stays"
+    }
+   ],
+   [
+    "2024",
+    "A NEW CHAPTER",
+    {
+     "ko": "STAYFOLIO Exit · DESIGN TRIP Start",
+     "en": "STAYFOLIO Exit · DESIGN TRIP Start"
+    }
+   ],
+   [
+    "NOW",
+    "ARCHILABLE",
+    {
+     "ko": "Space · Brand · Travel",
+     "en": "Space · Brand · Travel"
+    }
+   ]
+  ],
+  "aboutLabel": "ABOUT BENNY LEE",
+  "lead": {
+   "ko": "공간을 넘어,<br>삶의 방식을 기획하는 사람.",
+   "en": "Beyond space,<br>shaping ways of living."
+  },
+  "text": [
+   {
+    "ko": "이상묵(Benny Lee)은 아키레이블과 스테이폴리오의 창업자이자 공간 디자인 그룹 지랩의 공동 창업자다.",
+    "en": "Benny Lee (Lee Sang Muk) is the founder of ARCHILABLE and STAYFOLIO, and a co-founder of the space design group Z_Lab."
+   },
+   {
+    "ko": "수화림과 제로플레이스에서 시작된 그의 공간에 대한 탐구는 제주의 오래된 돌집을 재생한 눈먼고래로 이어졌고, 스테이폴리오를 통해 좋은 공간을 발견하고 경험하는 새로운 여행 문화를 만들어왔다.",
+    "en": "An exploration of space that began with SOOHWARIM and ZEROPLACE led to BLINDWHALE, an old stone house in Jeju brought back to life. Through STAYFOLIO, it grew into a new culture of travel, one of finding and experiencing good spaces."
+   },
+   {
+    "ko": "2024년 스테이폴리오에서의 여정을 마무리한 그는 디자인트립을 통해 세계의 아름다운 공간과 그 안에 담긴 철학을 기록하며 새로운 행보를 이어가고 있다.",
+    "en": "The STAYFOLIO journey came to a close in 2024. Since then, DESIGN TRIP has been the place where Benny records beautiful spaces around the world and the thinking inside them."
+   },
+   {
+    "ko": "현재 아키레이블을 중심으로 공간과 브랜드, 여행과 콘텐츠의 경계를 넘나들며 자신만의 미학과 삶의 방식을 탐구하고 있다.",
+    "en": "Today, with ARCHILABLE at the centre, Benny moves between space and brand, travel and content, exploring a personal aesthetic and way of living."
+   }
+  ],
+  "quote": {
+   "ko": "그에게 공간은 목적지가 아니라,<br>더 나은 삶을 발견하는 여정이다.",
+   "en": "Space is not a destination,<br>but a journey toward a better life."
+  },
+  "connectLabel": "CONNECT",
+  "connect": [
+   [
+    "INSTAGRAM",
+    "https://www.instagram.com/archiry/"
+   ],
+   [
+    "BLOG",
+    "https://blog.naver.com/archiry"
+   ],
+   [
+    "FACEBOOK",
+    "https://www.facebook.com/archiry"
+   ],
+   [
+    "THREADS",
+    "https://www.threads.com/@archiry"
+   ]
+  ]
+ }
+}
